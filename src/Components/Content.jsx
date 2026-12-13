@@ -88,7 +88,7 @@ const teachers = [
   { name: "Sarbeswar Panda", initials: "SP", imageUrl: "./Teachers/Sarbeswar-panda.png" },
   { name: "Gyanaranjan Panda", initials: "GP", imageUrl: "./Teachers/Gyanaranjan-panda.png" },
   { name: "Chumki Behera", initials: "CB", imageUrl: "./Teachers/Chumki-behera.png" },
-  { name: "Bishnupriya Panda", initials: "BP", imageUrl: "./Teachers/Bishnupriya-panda.png" },
+  // { name: "Bishnupriya Panda", initials: "BP", imageUrl: "./Teachers/Bishnupriya-panda.png" },
   { name: "Sandhyarani Panda", initials: "SP", imageUrl: "./Teachers/Sandhyarani-panda.png" },
 ];
 
