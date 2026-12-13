@@ -14,6 +14,12 @@ const WhatsAppIcon = () => (
   </svg>
 );
 
+const YouTubeIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.7 31.7 0 0 0 0 12a31.7 31.7 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.7 31.7 0 0 0 24 12a31.7 31.7 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z" />
+  </svg>
+);
+
 const MapPinIcon = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
@@ -142,6 +148,18 @@ const Footer = ({ onAdmissionClick, onNavigateHome }) => {
                   <WhatsAppIcon />
                 </span>
                 <span>WhatsApp: +91 8342916384</span>
+              </a>
+
+              <a
+                className="site-footer__contact-item"
+                href="https://www.youtube.com/@GyandeepAcademy-Khordha/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span className="site-footer__icon">
+                  <YouTubeIcon />
+                </span>
+                <span>YouTube: Gyandeep Academy</span>
               </a>
 
               <div className="site-footer__contact-item site-footer__contact-item--static">

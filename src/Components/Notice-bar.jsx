@@ -25,6 +25,16 @@ const NoticeBar = () => {
                     </svg>
                 </a>
                 <a
+                    href="https://www.youtube.com/@GyandeepAcademy-Khordha/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube"
+                >
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.7 31.7 0 0 0 0 12a31.7 31.7 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.7 31.7 0 0 0 24 12a31.7 31.7 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z" />
+                    </svg>
+                </a>
+                <a
                     href="https://www.instagram.com/gyandeep_academy_khordha/"
                     target="_blank"
                     rel="noopener noreferrer"
