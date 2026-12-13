@@ -5,7 +5,7 @@ const NoticeBar = () => {
         <div className="notice-bar">
             <div className="social-site">
                 <a
-                    href="https://www.facebook.com"
+                    href="https://www.facebook.com/gyandeep.academy.khordha/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Facebook"
@@ -25,7 +25,7 @@ const NoticeBar = () => {
                     </svg>
                 </a>
                 <a
-                    href="https://www.instagram.com"
+                    href="https://www.instagram.com/gyandeep_academy_khordha/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Instagram"
