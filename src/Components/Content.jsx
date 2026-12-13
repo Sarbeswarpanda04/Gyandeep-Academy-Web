@@ -84,12 +84,12 @@ const classes = [
 ];
 
 const teachers = [
-  { name: "Avijit Panda", initials: "AP", imageUrl: "./Teachers/Avijit-panda.png" },
-  { name: "Sarbeswar Panda", initials: "SP", imageUrl: "./Teachers/Sarbeswar-panda.png" },
-  { name: "Gyanaranjan Panda", initials: "GP", imageUrl: "./Teachers/Gyanaranjan-panda.png" },
-  { name: "Chumki Behera", initials: "CB", imageUrl: "./Teachers/Chumki-behera.png" },
+  { name: "Avijit Panda", initials: "AP", imageUrl: "/Teachers/Avijit-panda.png", width: 624, height: 624 },
+  { name: "Sarbeswar Panda", initials: "SP", imageUrl: "/Teachers/Sarbeswar-panda.png", width: 3277, height: 3277 },
+  { name: "Gyanaranjan Panda", initials: "GP", imageUrl: "/Teachers/Gyanaranjan-panda.png", width: 987, height: 987 },
+  { name: "Chumki Behera", initials: "CB", imageUrl: "/Teachers/Chumki-behera.png", width: 232, height: 232 },
   // { name: "Bishnupriya Panda", initials: "BP", imageUrl: "./Teachers/Bishnupriya-panda.png" },
-  { name: "Sandhyarani Panda", initials: "SP", imageUrl: "./Teachers/Sandhyarani-panda.png" },
+  { name: "Sandhyarani Panda", initials: "SP", imageUrl: "/Teachers/Sandhyarani-panda.png", width: 874, height: 874 },
 ];
 
 const Content = ({ onAdmissionClick }) => {
@@ -157,8 +157,12 @@ const Content = ({ onAdmissionClick }) => {
                   {showPhoto ? (
                     <img
                       src={teacher.imageUrl}
-                      alt={teacher.name}
+                      alt={`${teacher.name}, teacher at Gyandeep Academy, Khordha`}
+                      title={`${teacher.name} - Gyandeep Academy teacher`}
+                      width={teacher.width}
+                      height={teacher.height}
                       loading="lazy"
+                      decoding="async"
                       onError={() => markTeacherImageFailed(teacher.name)}
                     />
                   ) : (
